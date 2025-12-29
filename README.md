@@ -179,7 +179,7 @@ This project demonstrates proficiency in:
 
 **Palash Garg**
 - MS in Information Systems @ Northeastern University
-- LinkedIn: [Your LinkedIn]
+- LinkedIn: [[Your LinkedIn](https://www.linkedin.com/in/palashgarg/)]
 - Email: garg.pal@northeastern.edu
 
 ## 📄 License
