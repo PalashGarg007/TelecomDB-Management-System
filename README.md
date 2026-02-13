@@ -68,7 +68,7 @@ TelecomDB is a production-ready database solution that manages the complete life
 
 You can view the interactive ERD diagram by opening `TelecomDB_ERD.html` in your browser, or view the Mermaid version in `ERD_Mermaid.md`.
 
-### Mermaid ERD (Embeddable in GitHub)
+### Mermaid ERD
 
 ```mermaid
 erDiagram
@@ -399,10 +399,6 @@ This project is created for educational purposes as part of DAMG6210 - Database 
 **Palash Garg**
 - MS in Information Systems @ Northeastern University
 - Focus: Database Engineering & Software Development
-
-## 🔗 Related Projects
-
-- [PG Accounting](https://github.com/yourusername/pg-accounting) - Full-stack invoice management system
 
 ---
 
